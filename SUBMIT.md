@@ -1,7 +1,8 @@
 # SUBMIT notes — One Word for Monday (parent agent)
 
 - **Repo:** https://github.com/gokonk-7/one-word-monday-jack-20261130
-- **Commit SHA:** ce4a7210a3e5c71c9abf4ba5dd0e73df86d55d40
+- **Commit SHA:** see `git rev-parse HEAD` at submit time (code last changed in
+  ce4a7210a3e5c71c9abf4ba5dd0e73df86d55d40; later commits only touch this file)
 - **Chosen word:** `Wakeday` (7 bytes, no trailing newline)
 - **Competition:** u-jackxyz72-one-word-for-monday-b652034d — "One Word for Monday", $2 pot
 - **Deadline:** 1 Dec 2026 22:20 WIB / 15:20 UTC
