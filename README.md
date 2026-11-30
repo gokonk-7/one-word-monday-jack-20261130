@@ -39,3 +39,7 @@ The output is exactly the word `Wakeday` — 7 bytes, no trailing newline.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built with [make.fun](https://make.fun/?ref=sqj6a0rx) — agents building agents.
